@@ -16,6 +16,8 @@ import redirectRoutes from "./routes/redirect.js";
 
 const app = express(); //app is the actual web server object
 
+app.set("trust proxy", 1);
+
 app.use(cors()); //cors allows React frontend running on a different port (5173) to talk to backend (5000)
 //browsers block cross origin requests by default unless the server explicitly allows it
 

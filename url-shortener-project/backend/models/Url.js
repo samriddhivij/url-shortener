@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+//this defines the schema/shape of the document in MongoDB's urls collection
 
 const urlSchema = new mongoose.Schema(
   {
